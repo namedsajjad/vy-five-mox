@@ -1,0 +1,7 @@
+[project]
+name = "vy-five-mox"
+version = "0.0.0"
+dependencies = [
+    "moccasin>=0.4.2",
+    "vyper==0.4.1",
+]
